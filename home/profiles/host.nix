@@ -20,13 +20,15 @@
 
       function pi-sandbox
           set -l root (git rev-parse --show-toplevel 2>/dev/null)
-          if test -z "$root"
-              set root $PWD
+          or set root (pwd -P)
+          if not string match -q -- "$HOME/*" "$root"
+              echo "Error: Project must be inside $HOME" >&2
+              return 1
           end
-          set -l project (basename "$root")
+          set -l project (string replace -- "$HOME/" "" "$root")
           env PI_WORKSPACE="$root" PI_PROJECT_NAME="$project" \
               podman compose \
-              -f /home/f4z3r/opt/f4z3r/agentic-factory/compose.yaml \
+              -f $HOME/opt/f4z3r/agentic-factory/compose.yaml \
               --profile agent \
               run --rm pi
       end
