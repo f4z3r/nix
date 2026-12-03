@@ -7,25 +7,15 @@ updated: {NOW}
 version: 1.1.1
 @end
 
-* driver
-  - cost/efficiency case
-  - revenue case
-  - infrastructure case
-  - customer value
-  - risk and regulation case
-  - strategy case
-
-* external tracking link
-
 * goals
 ** ( ) ...
 
 * status
 ** {TODAY} project start
 
-* roadmap
-
 * decision log
+
+* roadmap
 
 * notes
 ** arc42
@@ -37,6 +27,6 @@ version: 1.1.1
 *** crosscutting concerns
 *** risks
 
-* stakeholders
+* indicators of completion
 
 * external resources
