@@ -16,13 +16,14 @@
         };
       };
       channels = {
-        dirs = builtins.fromTOML (builtins.readFile ./cable/dirs.toml);
-        norg = builtins.fromTOML (builtins.readFile ./cable/norg.toml);
-        channels = builtins.fromTOML (builtins.readFile ./cable/channels.toml);
         busted = builtins.fromTOML (builtins.readFile ./cable/busted.toml);
-        make-targets = builtins.fromTOML (builtins.readFile ./cable/make-targets.toml);
+        channels = builtins.fromTOML (builtins.readFile ./cable/channels.toml);
+        dirs = builtins.fromTOML (builtins.readFile ./cable/dirs.toml);
         fish-history = builtins.fromTOML (builtins.readFile ./cable/fish-history.toml);
         just-recipes = builtins.fromTOML (builtins.readFile ./cable/just-recipes.toml);
+        make-targets = builtins.fromTOML (builtins.readFile ./cable/make-targets.toml);
+        mise-tasks = builtins.fromTOML (builtins.readFile ./cable/mise-tasks.toml);
+        norg = builtins.fromTOML (builtins.readFile ./cable/norg.toml);
       };
     };
 

@@ -22,7 +22,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
     vim.bo[ev.buf].omnifunc = "v:lua.vim.lsp.omnifunc"
 
     -- diagnostics (debug/errors/refactor) commands
-    vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename, {
+    vim.keymap.set("n", "<leader>ar", vim.lsp.buf.rename, {
       buffer = ev.buf,
       desc = "rename symbol under cursor",
     })

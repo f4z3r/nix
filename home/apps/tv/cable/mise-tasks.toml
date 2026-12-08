@@ -1,0 +1,19 @@
+[metadata]
+name = "mise-tasks"
+description = "A channel to select tasks from mise"
+requirements = [ "mise",]
+
+[source]
+command = [ "mise tasks --name-only",]
+output = "mise run {}"
+
+[preview]
+command = "mise tasks info {}"
+
+[keybindings]
+ctrl-r = "actions:run"
+
+[actions.run]
+description = "Run a mise task"
+command = "mise run {}"
+mode = "execute"
