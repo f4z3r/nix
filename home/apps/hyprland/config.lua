@@ -275,14 +275,23 @@ hl.window_rule({
   center = true,
 })
 hl.window_rule({
+  name = "video content microsoft teams",
+  match = { class = "^brave-browser$", title = ".* Microsoft Teams .*" },
+  content = "video",
+  no_dim = true,
+  idle_inhibit = "focus",
+})
+hl.window_rule({
   name = "video content youtube",
   match = { class = "^brave-browser$", title = ".*YouTube.*" },
+  content = "video",
   no_dim = true,
   idle_inhibit = "focus",
 })
 hl.window_rule({
   name = "video content netflix",
   match = { class = "^brave-browser$", title = ".*Netflix.*" },
+  content = "video",
   no_dim = true,
   idle_inhibit = "focus",
 })
