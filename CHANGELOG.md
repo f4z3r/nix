@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### <!-- 0 -->Features
+- Enable aliases for agentic factory by @f4z3r
+- Improve project references for session aware sandboxing by @f4z3r
+- Update pi-sandbox to mount home paths by @f4z3r
+- Update templates for projects and areas by @f4z3r
+- Update teams to not dim when on calls by @f4z3r
+- Add mise tasks as television channel by @f4z3r
+
+### <!-- 1 -->Bug Fixes
+- Add bit depth of main monitor to 10 bit for presentations by @f4z3r
+
 ## [0.1.10] - 2026-11-10
 
 ### <!-- 0 -->Features
@@ -1036,6 +1049,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - System update by @f4z3r
 - Update executor.nvim by @f4z3r
 
+[unreleased]: https://github.com/f4z3r/nix
 [0.1.10]: https://github.com/f4z3r/nix/compare/v0.1.9...v0.1.10
 [0.1.9]: https://github.com/f4z3r/nix/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/f4z3r/nix/compare/v0.1.7...v0.1.8
