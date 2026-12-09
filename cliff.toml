@@ -103,6 +103,8 @@ commit_parsers = [
     { message = "^style", group = "<!-- 5 -->Styling" },
     { message = "^test", group = "<!-- 6 -->Testing" },
     { message = "^chore\\(release\\): prepare for", skip = true },
+    { message = "^chore: system update", skip = true },
+    { message = "^chore: update google-chrome", skip = true },
     { message = "^chore\\(deps.*\\)", skip = true },
     { message = "^chore\\(pr\\)", skip = true },
     { message = "^chore\\(pull\\)", skip = true },

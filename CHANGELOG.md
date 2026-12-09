@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.11] - 2026-12-08
 
 ### <!-- 0 -->Features
 - Enable aliases for agentic factory by @f4z3r
@@ -20,6 +20,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ## [0.1.10] - 2026-11-10
 
 ### <!-- 0 -->Features
+- Enable secure boot via lanzaboote by @f4z3r
 - Switch to master layout by default by @f4z3r
 - Make screen selection from hyprland float in center by @f4z3r
 - Remove presenterm for setup by @f4z3r
@@ -27,9 +28,6 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### <!-- 1 -->Bug Fixes
 - Improve pop-ups positioning by @f4z3r
 - Rollback to non material colours by @f4z3r
-
-### <!-- 7 -->Miscellaneous Tasks
-- System update by @f4z3r
 
 ## [0.1.9] - 2026-10-20
 
@@ -95,7 +93,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Try to get the container identities to work on RHOS by @f4z3r
 
 ### <!-- 7 -->Miscellaneous Tasks
-- System update by @f4z3r
+- Update google chrome by @f4z3r
 - Update pi agent to 0.6.0 by @f4z3r
 
 ## [0.1.0] - 2026-09-01
@@ -365,12 +363,14 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Remove dpms switch on idle due to bug with xps15 by @f4z3r
 - Full disable mouse by @f4z3r
 - Improve mark handling by @f4z3r
+- Switch to lix for package management by @f4z3r
 - Add D2 grammar to treesitter by @f4z3r
 - Add tup to setup by @f4z3r
 - Enable multiuser support via single array by @f4z3r
 - Update keybinding for clipboard history by @f4z3r
 - Add navic to setup and breadcrumbs on lualine by @f4z3r
 - Add typst support by @f4z3r
+- Deploy secfix agent by @f4z3r
 - Improve usage of loclist instead of argument list by @f4z3r
 - Change default wallpaper by @f4z3r
 - Update git hook to prevent pushing some files by @f4z3r
@@ -397,6 +397,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Update journal template by @f4z3r
 - Update jumping between prompt by @f4z3r
 - Add podman commands by @f4z3r
+- Remove kolide agent from setup by @f4z3r
 - Update configuration to update refs on rebase by @f4z3r
 - Create toggle for spelling by @f4z3r
 - Add btop to setup by @f4z3r
@@ -607,6 +608,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Improve how comments are handled by @f4z3r
 - Setup DAP again for Rust debugging by @f4z3r
 - Enable prek on the system and in this repo by @f4z3r
+- Follow truly unstable master for google-chrome by @f4z3r
 - Remove devbox and move to mise instead by @f4z3r
 - Update executor.nvim api usage based on updated branch by @f4z3r
 - Improve bindings by @f4z3r
@@ -746,6 +748,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Remove fifc plugin by @f4z3r
 - Handle broot cancels with dignity by @f4z3r
 - Remove firenvim from setup by @f4z3r
+- Move away from lix due to incompatibilities by @f4z3r
 - Follow mouse instead of keyboard by @f4z3r
 - Update empty workspace styling by @f4z3r
 - Fix linking path for dynamic object files by @f4z3r
@@ -926,6 +929,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Add thunar by @f4z3r
 - Added flameshot by @f4z3r
 - Delete unused file for tmux by @f4z3r
+- Update system by @f4z3r
 - Add onlyoffice as office replacement by @f4z3r
 - Cleanup, remove vimspector from setup again by @f4z3r
 - Improve nix app structure by @f4z3r
@@ -936,7 +940,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Add GNU make to setup by @f4z3r
 - Add openssl to setup by @f4z3r
 - Revert commit 5ed4143 by @f4z3r
+- Update system by @f4z3r
 - Update nix wallpaper by @f4z3r
+- System update by @f4z3r
+- Update system and update deprecated values by @f4z3r
 - Add spellcheck by @f4z3r
 - Update system and disable hadolint due to broken dependency by @f4z3r
 - Update spelling by @f4z3r
@@ -947,9 +954,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Switch from lfs to dysk due to name change by @f4z3r
 - Update spell files by @f4z3r
 - Update spelling by @f4z3r
-- System update by @f4z3r
 - Update plantuml by @f4z3r
-- System update by @f4z3r
 - Update spell files by @f4z3r
 - Update system by @f4z3r
 - Update luatext to newer version by @f4z3r
@@ -962,7 +967,6 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Update to new gruvbox upstream by @f4z3r
 - Update theme to new version by @f4z3r
 - Update gruvbox-material depedency by @f4z3r
-- System update by @f4z3r
 - Update gruvbox by @f4z3r
 - Remove orgmode stuff by @f4z3r
 - Remove final orgmode stuff, update neorg shortcuts by @f4z3r
@@ -981,7 +985,6 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Add ticktick to setup by @f4z3r
 - Add pandoc to setup by @f4z3r
 - Update sofa by @f4z3r
-- System update by @f4z3r
 - Update luatext to version 1.2.0 by @f4z3r
 - Update sofa to 0.5.0 by @f4z3r
 - Update gruvbox-material version by @f4z3r
@@ -991,49 +994,29 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Update gruvbox-material version by @f4z3r
 - Replace true-zen with zen-mode and fix some git neo-tree stuff by @f4z3r
 - Readd harpoon to setup by @f4z3r
-- System update by @f4z3r
 - Use new sofa version 0.5.2 by @f4z3r
 - Update tmux-tea to new version by @f4z3r
 - Remove luasnip_choice plugin by @f4z3r
-- System update by @f4z3r
 - Update gruvbox theme by @f4z3r
-- System update, attempt to fix gtk by @f4z3r
 - Update spelling by @f4z3r
 - Update gruvbox to use fixed tag of newly released version by @f4z3r
 - Update headlines to original repo by @f4z3r
 - Update journal template with goals by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
+- Switch to official repo by @f4z3r
 - Remove various tech debt by @f4z3r
-- System update by @f4z3r
 - Update rest configuration for new version by @f4z3r
-- System update by @f4z3r
+- Update lix version by @f4z3r
 - Update gruvbox-material version to 1.5.0 by @f4z3r
+- Update lix to latest version by @f4z3r
 - Update headlines setup by @f4z3r
-- System update by @f4z3r
 - Update vim specific plugins by @f4z3r
-- System update by @f4z3r
 - Remove obsolete nd package by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
 - Update neotest-busted to new upstream version by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
 - Some cleanup by @f4z3r
-- System update by @f4z3r
 - Update spelling file by @f4z3r
-- System update by @f4z3r
 - Upate stateversions to 26.05 by @f4z3r
 - Remove obsolete stuff from gruvbox configuration by @f4z3r
 - Move ftplugin configuration to Lua by @f4z3r
-- System update by @f4z3r
 - Update to pre-release version of gruvbox by @f4z3r
 - Update pi to use qwen coder free in vim by @f4z3r
 - Use mistralai/mistral-small-2603 for embedded pi by @f4z3r
@@ -1042,14 +1025,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Update to version 0.2.1 of sandbox image by @f4z3r
 - Update to version 0.2.2 by @f4z3r
 - Update to version 0.3.0 by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
 - Update pi agent to 0.5.2 by @f4z3r
-- System update by @f4z3r
-- System update by @f4z3r
 - Update executor.nvim by @f4z3r
 
-[unreleased]: https://github.com/f4z3r/nix
+[0.1.11]: https://github.com/f4z3r/nix/compare/v0.1.10...v0.1.11
 [0.1.10]: https://github.com/f4z3r/nix/compare/v0.1.9...v0.1.10
 [0.1.9]: https://github.com/f4z3r/nix/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/f4z3r/nix/compare/v0.1.7...v0.1.8
