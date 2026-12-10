@@ -49,3 +49,8 @@ end
 
 -- disable the splash screen
 vim.opt.shortmess:append("I")
+
+-- use tv for ui select
+if vim.env.TMUX then
+  vim.ui.select = require("lazy.utils").ui_select
+end

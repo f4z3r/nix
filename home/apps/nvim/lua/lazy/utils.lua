@@ -41,19 +41,22 @@ function utils.split(str, sep)
 end
 
 function utils.select_with_tv(items)
+  local output = vim.fn.tempname()
   if type(items) == "string" then
     -- handle channel
     assert(
       os.execute(
         string.format(
-          [[tmux display-popup -d "#{pane_current_path}" -xC -yC -w 80%% -h 75%% -E 'tv %s > /tmp/tv-capture']],
-          items
+          [[tmux display-popup -d "#{pane_current_path}" -xC -yC -w 80%% -h 75%% -E 'tv %s > %s']],
+          items,
+          output
         )
       )
     )
   else
     -- handle item list, use input file to avoid quote issues with bash
-    local fh_writer, err = io.open("/tmp/tv-input", "w")
+    local input = vim.fn.tempname()
+    local fh_writer, err = io.open(input, "w")
     if err then
       return
     end
@@ -62,12 +65,15 @@ function utils.select_with_tv(items)
     fh_writer:close()
     assert(
       os.execute(
-        [[tmux display-popup -d "#{pane_current_path}" -xC -yC -w 80% -h 75% -E 'cat /tmp/tv-input | tv > /tmp/tv-capture']]
+        string.format(
+          [[tmux display-popup -d "#{pane_current_path}" -xC -yC -w 80%% -h 75%% -E 'cat %s | tv > %s']],
+          input,
+          output
+        )
       )
     )
-    assert(os.execute([[rm "/tmp/tv-input"]]))
   end
-  local fh_reader, err = io.open("/tmp/tv-capture", "r")
+  local fh_reader, err = io.open(output, "r")
   if err then
     return
   end
@@ -75,6 +81,37 @@ function utils.select_with_tv(items)
   local content = fh_reader:read("*a")
   fh_reader:close()
   return content
+end
+
+function utils.ui_select(items, opts, on_choice)
+  opts = opts or {}
+
+  if #items == 0 then
+    on_choice(nil, nil)
+    return
+  end
+
+  local format = opts.format_item or tostring
+  local entries = {}
+
+  for i, item in ipairs(items) do
+    entries[i] = string.format("%d. %s", i, format(item):gsub("[\r\n]", " "))
+  end
+
+  local result = utils.select_with_tv(entries)
+
+  if not result or result == "" then
+    on_choice(nil, nil)
+    return
+  end
+
+  local idx = tonumber(result:match("^(%d+)%. "))
+
+  if idx and items[idx] ~= nil then
+    on_choice(items[idx], idx)
+  else
+    on_choice(nil, nil)
+  end
 end
 
 return utils
