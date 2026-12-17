@@ -2,6 +2,8 @@
 
 local leader = "<leader>d"
 
+local border = "single"
+
 local mappings = {
   {
     mode = "n",
@@ -32,30 +34,34 @@ vim.api.nvim_create_autocmd("LspAttach", {
     })
 
     -- signature help
-    vim.keymap.set("i", "<c-k>", vim.lsp.buf.signature_help, {
-      buffer = ev.buffer,
+    vim.keymap.set("i", "<c-k>", function()
+      vim.lsp.buf.signature_help({ border = border })
+    end, {
+      buffer = ev.buf,
       desc = "show signature help",
     })
-    vim.keymap.set("n", "K", vim.lsp.buf.hover, {
-      buffer = ev.buffer,
+    vim.keymap.set("n", "K", function()
+      vim.lsp.buf.hover({ border = border })
+    end, {
+      buffer = ev.buf,
       desc = "show hover information",
     })
 
     -- goto commands prefixed with g
     vim.keymap.set("n", "gD", vim.lsp.buf.declaration, {
-      buffer = ev.buffer,
+      buffer = ev.buf,
       desc = "go to declaration",
     })
     vim.keymap.set("n", "gd", "<cmd>Trouble lsp_definitions<cr>", {
-      buffer = ev.buffer,
+      buffer = ev.buf,
       desc = "go to definition in trouble",
     })
     vim.keymap.set("n", "gi", "<cmd>Trouble lsp_implementations<cr>", {
-      buffer = ev.buffer,
+      buffer = ev.buf,
       desc = "go to implementation in trouble",
     })
     vim.keymap.set("n", "gr", "<cmd>Trouble lsp_references<cr>", {
-      buffer = ev.buffer,
+      buffer = ev.buf,
       desc = "go to references in trouble",
     })
   end,

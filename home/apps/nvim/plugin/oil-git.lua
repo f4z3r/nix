@@ -1,5 +1,4 @@
 require("oil-git").setup({
-  ignore_git_signs = true,
   highlights = {
     OilGitAdded = { link = "Green" },
     OilGitModified = { link = "Yellow" },
