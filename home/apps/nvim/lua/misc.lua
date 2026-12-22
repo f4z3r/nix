@@ -11,6 +11,7 @@ vim.o.formatoptions = vim.o.formatoptions .. "q"
 
 vim.o.history = 100
 vim.o.undofile = true
+vim.cmd.packadd("nvim.undotree")
 
 vim.o.wildmenu = true
 vim.o.wildmode = "list:longest,full"

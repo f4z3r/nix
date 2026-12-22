@@ -49,6 +49,12 @@ local mappings = {
   },
   {
     mode = "n",
+    suffix = "u",
+    command = "<cmd>Undotree<cr>",
+    desc = "Toggle unto tree",
+  },
+  {
+    mode = "n",
     suffix = "c",
     command = toggle_conceal,
     desc = "Toggle conceal",
@@ -72,14 +78,6 @@ local mappings = {
       vim.opt_local.wrap = not vim.opt_local.wrap:get()
     end,
     desc = "Toggle wrapping",
-  },
-  {
-    mode = "n",
-    suffix = "W",
-    command = function()
-      require("visual-whitespace").toggle()
-    end,
-    desc = "Toggle visual whitespace",
   },
   {
     mode = "n",
