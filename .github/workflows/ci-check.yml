@@ -22,7 +22,7 @@ jobs:
         uses: 0xc000022070/setup-alejandra@9be7eb076db32edb4608c6c8c48eb08681c4aad7 # v4.0.0
 
       - name: Lint Markdown and JSON files
-        uses: creyD/prettier_action@8c18391fdc98ed0d884c6345f03975edac71b8f0 # v4.6
+        uses: creyD/prettier_action@e1a57455a9970a68d6e4aa48d8310f842daa777c # v4.7.0
         with:
           prettier_options: --ignore-unknown
           dry: True
